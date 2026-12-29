@@ -1,6 +1,11 @@
 {
-  "owner": "umbrelladocs",
+  "owner": "UmbrellaDocs",
   "repo": "action-linkspector",
-  "version": "",
-  "url": "https://github.com/umbrelladocs/action-linkspector"
+  "version": "v1.6.0",
+  "commit_sha": "255d2531a927761d9d5e4ef049b4769da77b5cbb",
+  "url": "https://github.com/UmbrellaDocs/action-linkspector",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2"
 }
